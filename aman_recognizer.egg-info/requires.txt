@@ -1,0 +1,4 @@
+selenium
+webdriver_manager
+chromedriver_autoinstaller
+mtranslate

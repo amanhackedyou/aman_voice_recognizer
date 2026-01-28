@@ -1,0 +1,8 @@
+Licence.txt
+setup.py
+aman_recognizer/__init__.py
+aman_recognizer.egg-info/PKG-INFO
+aman_recognizer.egg-info/SOURCES.txt
+aman_recognizer.egg-info/dependency_links.txt
+aman_recognizer.egg-info/requires.txt
+aman_recognizer.egg-info/top_level.txt

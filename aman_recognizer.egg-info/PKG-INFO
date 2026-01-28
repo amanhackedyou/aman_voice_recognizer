@@ -1,0 +1,16 @@
+Metadata-Version: 2.1
+Name: aman_recognizer
+Version: 0.0.1
+Summary: aman_recognizer is a cutting-edge Python package that provides the fastest speech recognition system alongside a powerful text-to-speech (TTS) solution.
+Author: Aman Programmer
+Author-email: ay12121230@gmail.com
+Requires-Python: >=3.6
+License-File: Licence.txt
+Requires-Dist: selenium
+Requires-Dist: webdriver_manager
+Requires-Dist: chromedriver_autoinstaller
+Requires-Dist: mtranslate
+
+aman_recognizer is an open-source Python package designed to revolutionize speech-based applications. Featuring the fastest speech recognition system, it accurately transcribes spoken words into text with exceptional speed and precision.
+
+In addition to its advanced recognition capabilities, the package offers a robust text-to-speech (TTS) system, enabling seamless conversion of text into natural-sounding audio.
